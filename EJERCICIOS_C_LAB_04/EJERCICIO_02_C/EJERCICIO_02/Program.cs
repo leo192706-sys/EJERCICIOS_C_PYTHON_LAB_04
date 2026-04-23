@@ -1,0 +1,40 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+
+namespace EJERCICIO_02
+{
+    internal class Program
+    {
+        static void Main(string[] args)
+        {
+            Console.WriteLine("=== Menú de Operaciones ===");
+            Console.WriteLine("1. Calcular área de un círculo");
+            Console.WriteLine("2. Calcular área de un cuadrado");
+            Console.WriteLine("3. Calcular área de un triángulo");
+            Console.WriteLine("4. Salir");
+            Console.WriteLine("Seleccione una opción (1-4): ");
+            int opcion = int.Parse(Console.ReadLine());
+            switch (opcion) // evalúa el valor de la variable
+            {
+                case 1:
+                    Console.WriteLine("Área círculo = p x r2");
+                    break; // obligatorio en C# - termina el case
+                case 2:
+                    Console.WriteLine("Área cuadrado = lado2");
+                    break;
+                case 3:
+                    Console.WriteLine("Área triangulo = (base * altura)/2");
+                    break;
+                case 4:
+                    Console.WriteLine("Saliendo del programa...");
+                    break;
+                default: // si ningun case coincide
+                    Console.WriteLine("Opción Invalida. Ingrese un número del 1 al 4.");
+                    break;
+            }
+        }
+    }
+}

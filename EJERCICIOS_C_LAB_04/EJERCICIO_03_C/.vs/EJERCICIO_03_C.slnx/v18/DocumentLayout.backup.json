@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\LEONARDO\\Desktop\\LAB_04_EJERCICIOS_C_PYTHON\\EJERCICIOS_C_LAB_04\\EJERCICIO_03_C\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{27AAD7EC-91AD-4C48-B1E3-AC281718A1D4}|EJERCICIO_03_C\\EJERCICIO_03_C.csproj|c:\\users\\leonardo\\desktop\\lab_04_ejercicios_c_python\\ejercicios_c_lab_04\\ejercicio_03_c\\ejercicio_03_c\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{27AAD7EC-91AD-4C48-B1E3-AC281718A1D4}|EJERCICIO_03_C\\EJERCICIO_03_C.csproj|solutionrelative:ejercicio_03_c\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\LEONARDO\\Desktop\\LAB_04_EJERCICIOS_C_PYTHON\\EJERCICIOS_C_LAB_04\\EJERCICIO_03_C\\EJERCICIO_03_C\\Program.cs",
+              "RelativeDocumentMoniker": "EJERCICIO_03_C\\Program.cs",
+              "ToolTip": "C:\\Users\\LEONARDO\\Desktop\\LAB_04_EJERCICIOS_C_PYTHON\\EJERCICIOS_C_LAB_04\\EJERCICIO_03_C\\EJERCICIO_03_C\\Program.cs*",
+              "RelativeToolTip": "EJERCICIO_03_C\\Program.cs*",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAAABwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-23T09:16:00.31Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
